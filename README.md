@@ -15,7 +15,7 @@ An interactive prototype built for **Operation 10 Lakh**, my growth-strategy sub
 It is a single static file with no build step. Open `index.html` in any browser, or host it on GitHub Pages.
 
 ## Tech
-Plain HTML, CSS and JavaScript. Fonts: Anton, Poppins and Inter (Google Fonts).
+Plain HTML, CSS and JavaScript. Fonts: DM Serif Display and Poppins, both in `fonts/`. The first version is kept at `previous.html`.
 
 ## Author
 Pravin Kumar Mahato · BIT Mesra · kumar02pravin@gmail.com
