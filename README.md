@@ -1,5 +1,7 @@
 # Career Wrapped 2026 — concept prototype
 
+[![Highlights, with a gift-wrapped office chair as the h](images/cover-2027.jpg)](https://piku020505.github.io/career-wrapped/)
+
 An interactive prototype built for **Operation 10 Lakh**, my growth-strategy submission to *The Lakhpati Internship — Think like a Growth Hacker* (Unstop, 2026).
 
 > **Not an official Unstop product.** All names, numbers, percentiles and opportunities shown are illustrative sample data.
